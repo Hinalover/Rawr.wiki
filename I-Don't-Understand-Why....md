@@ -14,8 +14,8 @@ Once you have everything above configured correctly, there are still several rea
 
 If you've double checked the above mentioned settings and possible causes, and you're still confused as to why Rawr would suggest for you to Gem/Enchant/Gear a certain way, please do the following:
 
-* Before doing anything else, please check our [FAQ|FAQ], and don't forget to check for model-specific issues.
-* Search for an existing entry in the Issue Tracker for the issue you're experiencing.
-* Read the [Bug Reporting Format Guide|BugReportingFormatGuide].
-* Post a bug report describing the issue.
-* **Attach your character file to that issue.**
+1. Before doing anything else, please check our [FAQ|FAQ], and don't forget to check for model-specific issues.
+2. Search for an existing entry in the Issue Tracker for the issue you're experiencing.
+3. Read the [Bug Reporting Format Guide|BugReportingFormatGuide].
+4. Post a bug report describing the issue.
+5. **Attach your character file to that issue.**
