@@ -7,9 +7,11 @@ We now have a Rawr Official Addon for in-game exporting and importing of charact
 <http://wow.curse.com/downloads/wow-addons/details/rawr-official.aspx>
 
 ## Tour of Rawr
-* <http://www.youtube.com/watch?v=OjRM5SUoOoQ>
-* Or in French: <http://www.youtube.com/watch?v=1p48SUFiq1M> (thanks to **KuroiSerenity**)
-* Or in German: <http://www.youtube.com/watch?v=WU6xGkmV7v4> (thanks to **Lyrokk**)
+<http://www.youtube.com/watch?v=OjRM5SUoOoQ>
+
+_Or in French: <http://www.youtube.com/watch?v=1p48SUFiq1M> (thanks to **KuroiSerenity**)_
+
+_Or in German: <http://www.youtube.com/watch?v=WU6xGkmV7v4> (thanks to **Lyrokk**)_
 
 ## Features
 * Extremely user friendly, graphical, fast, easy to use interface.
